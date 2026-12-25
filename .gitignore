@@ -1,0 +1,9 @@
+*.asv
+*.autosave
+slprj/
+~$*
+results/*.mat
+results/figures/*.fig
+results/logs/
+# PDF is published instead (the PowerPoint has speaker notes)
+*.pptx
